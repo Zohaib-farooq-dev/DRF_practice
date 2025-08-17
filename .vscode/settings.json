@@ -1,0 +1,8 @@
+{
+    "python.pythonPath": "C:/drf-ml-project/env/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "C:/drf-ml-project/drf_ml",
+        "C:/drf-ml-project/drf_ml/inference"
+    ],
+    "python.languageServer": "Pylance"
+}

@@ -1,0 +1,22 @@
+# Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+env/
+venv/
+*.sqlite3  # agar dev database use kiya hai
+*.log
+*.pot
+*.py[cod]
+*.swp
+
+# Django specific
+*.mo
+*.DS_Store
+staticfiles/
+media/
+db.sqlite3
+
+# Environment variables
+.env
